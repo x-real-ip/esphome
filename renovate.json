@@ -1,0 +1,15 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>x-real-ip/github-actions:renovate-preset"],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "OpenTherm Gateway firmware version noted in its README; a PR means new firmware to flash.",
+      "managerFilePatterns": ["/^opentherm-gateway/README\\.md$/"],
+      "matchStrings": ["Firmware version: (?<currentValue>\\S+)"],
+      "depNameTemplate": "Laxilef/OTGateway",
+      "datasourceTemplate": "github-releases",
+      "extractVersionTemplate": "^v?(?<version>.+)$"
+    }
+  ]
+}
