@@ -1,6 +1,6 @@
 https://github.com/Laxilef/OTGateway/wiki#quick-start
 
-Firmware version: 1.5.1
+Firmware version: 2.0.3
 
 Renovate opens a PR when a newer firmware is released. Download its `firmware_d1_mini_*.bin` and
 `filesystem_d1_mini_*.bin` from the release, replace the files here, update the commands below and flash.
