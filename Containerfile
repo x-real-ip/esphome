@@ -1,4 +1,4 @@
-FROM ghcr.io/esphome/esphome:2026.11.3
+FROM ghcr.io/esphome/esphome:2026.12.0
 
 COPY ./src/config /config
 
